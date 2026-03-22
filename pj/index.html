@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food App</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <h1>Food Menu 🍣</h1>
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search food... 🍱">
+    </div>
+
+    <!-- Login/Register -->
+    <div class="auth-buttons" id="authBox">
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </div>
+
+    <!-- User + Logout -->
+    <div id="userBox"></div>
+
+    <!-- Cart -->
+    <a href="cart.html" class="cart-btn">🛒</a>
+</header>
+
+
+<nav id="categories" class="categories-bar"></nav>
+<main id="products" class="products"></main>
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+    <div class="modal-content">
+        <span onclick="closeModal()">✖</span>
+        <img id="modal-img">
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+    </div>
+</div>
+
+<div class="sakura-container"></div>
+
+<script src="up.js"></script>
+<script src="login.js"></script>
+</body>
+</html>
